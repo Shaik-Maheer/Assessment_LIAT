@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Interactive sales deck for West Edmonton Mall: retail leasing, sponsorship, and event platform storytelling."
+    />
+    <title>Interactive Sales Deck</title>
+    <link rel="stylesheet" href="./src/styles/main.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#content">Skip to content</a>
+
+    <div class="top-progress" aria-hidden="true">
+      <span data-progress></span>
+    </div>
+
+    <div class="site-shell">
+      <header class="meta-row">
+        <div class="brand-meta">
+          <p data-property-tagline></p>
+          <h1 data-property-name></h1>
+        </div>
+        <div class="cta-rail" data-cta-rail></div>
+      </header>
+
+      <main id="content">
+        <nav class="left-nav" data-nav aria-label="Deck navigation"></nav>
+
+        <section class="deck-body">
+          <section class="hero" id="opening" data-section="opening" aria-label="Opening cinematic section">
+            <div class="hero-media">
+              <iframe
+                title="Opening reel"
+                loading="eager"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                allowfullscreen
+                data-hero-video
+              ></iframe>
+            </div>
+            <div class="hero-content">
+              <p class="kicker">Interactive Commercial Deck</p>
+              <h2 data-hero-title></h2>
+              <p data-hero-subtitle></p>
+              <div class="hero-stats" data-hero-stats></div>
+            </div>
+          </section>
+
+          <section class="section-stack" data-sections></section>
+
+          <section class="modules-zone" aria-label="Expandable architecture preview">
+            <p class="kicker">Phase 2 Ready</p>
+            <h2>Modular Growth Architecture</h2>
+            <div class="modules-grid" data-modules-grid></div>
+            <p class="footer-note">
+              Source notes: Publicly available West Edmonton Mall materials and official media channels are used as
+              base references for storytelling direction and metrics.
+            </p>
+          </section>
+        </section>
+      </main>
+    </div>
+
+    <aside class="module-drawer" data-module-drawer aria-live="polite">
+      <button class="drawer-backdrop" data-drawer-backdrop aria-label="Close module panel"></button>
+
+      <div class="drawer-panel" role="dialog" aria-modal="true" aria-label="Module details">
+        <div class="drawer-top">
+          <h3 data-drawer-title></h3>
+          <button class="icon-button" data-drawer-close aria-label="Close module">✕</button>
+        </div>
+
+        <div>
+          <p data-drawer-intro></p>
+          <ul data-drawer-highlights></ul>
+        </div>
+
+        <a class="chip-button drawer-action" data-drawer-cta href="#">Continue</a>
+      </div>
+    </aside>
+
+    <script type="module" src="./src/js/main.js"></script>
+  </body>
+</html>
